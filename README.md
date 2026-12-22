@@ -1,4 +1,4 @@
-# blinktsales_analysis
+# Blinkt_sales_analysis
 
 BLINKIT SALES ANAYLSIS :- In this project, I analyzed Blinkit's sales data to uncover key business insights using Power BI. The dashboard highlights top-selling products, sales trends over time, and customer buying behavior across regions. It helps in identifying growth opportunities and optimizing product strategy based on real-time insights.
 
@@ -37,6 +37,8 @@ Chart requirments
 
 7. All Metrics by Outlet Type:
 	Objective: Provide a comprehensive view of all key metrics (Total Sales, Average Sales, Number of Items, Average Rating) 	broken down by different outlet types.
-	Chart Type: Matrix Card.<img width="1279" height="744" alt="blinkt report dashboard (1)" src="https://github.com/user-attachments/assets/8682f8a8-05f1-490e-a5ac-09f49f3de2bb" />
+	Chart Type: Matrix Card.
+
+<img width="1279" height="744" alt="blinkt report dashboard (1)" src="https://github.com/user-attachments/assets/8682f8a8-05f1-490e-a5ac-09f49f3de2bb" />
 
 
